@@ -331,42 +331,42 @@ devicetree_library(
     ],
 )
 
-define_sun()
+#define_sun()
 
 #define_autogvm()
 
 #define_autogvmlv()
 
-define_sun_tuivm()
+#define_sun_tuivm()
 
-define_sun_oemvm()
+#define_sun_oemvm()
 
-define_sun_vms()
+#define_sun_vms()
 
 define_canoe()
 
-define_canoe_tuivm()
+#define_canoe_tuivm()
 
-define_canoe_oemvm()
+#define_canoe_oemvm()
 
-define_canoe_vms()
+#define_canoe_vms()
 
-define_art()
+#define_art()
 
-define_art_tuivm()
+#define_art_tuivm()
 
-define_art_oemvm()
+#define_art_oemvm()
 
-define_art_vms()
+#define_art_vms()
 
-define_pebble_le()
+#define_pebble_le()
 
-define_vienna()
+#define_vienna()
 
 #define_lahaina()
 
 #define_x1p42100()
 
-define_parrot()
+#define_parrot()
 
-define_parrot_tuivm()
+#define_parrot_tuivm()

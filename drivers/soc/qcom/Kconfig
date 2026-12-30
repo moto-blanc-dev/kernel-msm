@@ -19,6 +19,13 @@ config WUKONG_DTB
     help
         Only include Motorola Leap device specific device tree.
 
+config BLANC_DTB
+    depends on MMI_DEVICE_DTBS
+    default n
+    bool "Motorola Mobility Blanc Device DTB"
+    help
+        Enable Motorola Razr Fold (blanc) device specific camera/DTB logic.
+
 config MOT_DRV_CCI_DEBUG_INTF
     default n
     bool "enable cci debug"
@@ -172,6 +179,24 @@ config MOT_STABILITY_FIX
 	bool "enable stability fixes"
 	help
 	  Enable camera kernel stability issue fixing such as panic.
+
+config MOT_STABILITY_FIXES
+	default n
+	bool "enable stability fixes (legacy macro)"
+	help
+	  Enable Motorola camera actuator stability fixes.
+
+config MOT_DRV_OIS_MODIFY_VDDIO
+	default n
+	bool "enable OIS modify vddio"
+	help
+	  Enable OIS VDDIO modification for SEM1218S on blanc.
+
+config MOT_QCOM_PANEL_NOTIFIER
+	default n
+	bool "enable Motorola dual-panel FPS notifier clients"
+	help
+	  Add PANEL_EVENT_NOTIFIER_CLIENT_FPS_PRIMARY and FOLD for goodix_fod_mmi.
 
 config MOT_PON_LOG
 	default n

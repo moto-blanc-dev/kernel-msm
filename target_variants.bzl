@@ -2,7 +2,7 @@ targets = [
     # keep sorted
     "art",
     #"autogvm",
-    #"canoe",
+    "canoe",
     #"gen3auto",
     #"sun",
     #"lahaina",

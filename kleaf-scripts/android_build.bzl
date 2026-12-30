@@ -92,7 +92,7 @@ def define_single_android_build(
                 "modules-lists/modules.vendor_blocklist.msm.{}".format(name),
                 "modules-lists/modules.vendor_blocklist.msm.{}.moto".format(name),
                 "modules-lists/modules.vendor_blocklist.msm.{}.moto.{}".format(name, mmi_product_name),
-        ]),
+        ], allow_empty = True),
         outs = ["modules.vendor_blocklist.msm.{}".format(stem)],
         cmd = """
           touch "$@"

@@ -25,6 +25,7 @@ dispcc-canoe.ko
 evacc-canoe.ko
 gcc-alor.ko
 gcc-canoe.ko
+qcom-cpufreq-hw.ko
 gdsc-regulator.ko
 gpucc-canoe.ko
 tcsrcc-canoe.ko
@@ -43,6 +44,7 @@ dcvs_fp.ko
 qcom-dcvs.ko
 qcom_llcc_pmu.ko
 qcom-pmu-lib.ko
+kryo_arm64_edac.ko
 proxy-consumer.ko
 rpmh-regulator.ko
 stub-regulator.ko

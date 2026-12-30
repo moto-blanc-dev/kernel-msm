@@ -71,6 +71,7 @@ def register_modules(registry):
             "drivers/virt/gunyah/gh_rm_heap_manager.c",
             "include/linux/gunyah/gh_rm_heap_manager.h",
             "drivers/virt/gunyah/gh_rm_drv_private.h",
+            "drivers/virt/gunyah/rsc_mgr.h",
             "include/linux/mem-prot.h",
         ],
         deps = [
